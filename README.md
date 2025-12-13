@@ -11,21 +11,21 @@ Signal → Feature → Model → MCU → Dashboard
 
 ---
 
-## 🚀 Focus
-- 🔧 **Embedded Systems / IoT**  
+## Focus
+- **Embedded Systems / IoT**  
   STM32（CubeIDE）、I2C / UART、IMU / mmWave 感測器整合  
-- 📐 **Feature-Based Machine Learning**  
+- **Feature-Based Machine Learning**  
   PCA-like 特徵萃取、DCT、統計特徵、Random Forest、輕量 CNN  
-- 🧠 **On-Chip Algorithms**  
+- **On-Chip Algorithms**  
   在記憶體與運算受限條件下，設計可部署於 MCU 的模型  
-- 🌐 **System & Dashboard Integration**  
+- **System & Dashboard Integration**  
   Next.js + MongoDB / Firebase（Vercel 部署），完整資料流可視化  
 
 ---
 
-## 🔥 Featured Projects
+## Featured Projects
 
-### 🎥 AIDAR — Abnormal Incident Detection & Alerting Radar
+### AIDAR — Abnormal Incident Detection & Alerting Radar
 - **Overview**：  
   以特徵工程與 CNN-based 時序模型，偵測監視器中的打架事件  
 - **Tech**：  
@@ -37,7 +37,7 @@ Signal → Feature → Model → MCU → Dashboard
 
 ---
 
-### 💧 Water NoLeak — 非侵入式智慧漏水監測
+### Water NoLeak — 非侵入式智慧漏水監測
 - **Overview**：  
   以 IMU 訊號進行特徵萃取與機器學習推論，判斷漏水風險  
 - **Tech**：  
@@ -49,7 +49,7 @@ Signal → Feature → Model → MCU → Dashboard
 
 ---
 
-### 🎮 DriveSync — Racing Wheel Virtual Dashboard
+### DriveSync — Racing Wheel Virtual Dashboard
 - **Overview**：  
   即時解析串口資料（RPM / Gear / Speed），呈現虛擬儀表板  
 - **Tech**：  
@@ -61,7 +61,7 @@ Signal → Feature → Model → MCU → Dashboard
 
 ---
 
-## 🧰 Languages & Tools
+## Languages & Tools
 
 <p align="left">
   <!-- Programming Languages -->
@@ -88,6 +88,10 @@ Signal → Feature → Model → MCU → Dashboard
   <img src="https://skillicons.dev/icons?i=git,bash,postman" />
 </p>
 
+## 📊 Most Used Languages
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=cnfzon&layout=compact&langs_count=6&hide=html,css&theme=transparent)
+
 ---
 
 ## 📫 Contact & Links
@@ -98,5 +102,5 @@ Signal → Feature → Model → MCU → Dashboard
 
 ---
 
-### ✨ Fun fact
+### Fun fact
 > I enjoy turning raw sensor data into meaningful features.
