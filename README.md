@@ -4,9 +4,6 @@
 **Embedded Systems × Machine Learning × On-Chip Algorithms**  
 NTUT ECE (Undergraduate)
 
-把原始感測資料，轉成**可在晶片上落地的演算法與系統**  
-Signal → Feature → Model → MCU → Dashboard
-
 </div>
 
 ---
