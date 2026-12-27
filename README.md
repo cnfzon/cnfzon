@@ -1,21 +1,21 @@
 <!-- ============================== HEADER ============================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,55:0EA5E9,100:22D3EE&height=210&section=header&text=cnfzon&fontSize=70&fontColor=FFFFFF&fontAlignY=34&desc=Computer%20Vision%20%C2%B7%20Edge%20AI%20%C2%B7%20Embedded%20Systems&descSize=17&descAlignY=56&animation=fadeIn" alt="cnfzon" width="100%" />
+  <img src="assets/header.svg" alt="cnfzon" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=900&color=0EA5E9&center=true&vCenter=true&width=660&lines=Auditing+false+alarms+in+surveillance+video+AI;Edge+AI+on+Raspberry+Pi%2C+Jetson+and+STM32;Contributor+to+Tera+Term+and+FPGATwin;Rust+on+the+side%3A+an+NES+emulator+with+rollback+netplay;QNAP+intern+from+Jan+2027" alt="typing intro" />
+  <img src="assets/typing.svg" alt="typing intro" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/chi-ruei-li-185931374"><img src="https://img.shields.io/badge/LinkedIn-cnfzon-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="mailto:cnfzon.5@gmail.com"><img src="https://img.shields.io/badge/Email-cnfzon.5%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://sites.google.com/view/cnfzon"><img src="https://img.shields.io/badge/Portfolio-Google%20Sites-34A853?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://leetcode.com/u/cnfzon/"><img src="https://img.shields.io/badge/LeetCode-cnfzon-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="https://www.linkedin.com/in/chi-ruei-li-185931374"><img src="assets/badges/linkedin.svg" alt="LinkedIn" /></a>
+  <a href="mailto:cnfzon.5@gmail.com"><img src="assets/badges/email.svg" alt="Email" /></a>
+  <a href="https://sites.google.com/view/cnfzon"><img src="assets/badges/portfolio.svg" alt="Portfolio" /></a>
+  <a href="https://leetcode.com/u/cnfzon/"><img src="assets/badges/leetcode.svg" alt="LeetCode" /></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Open%20to-Summer%202027%20internships%20%C2%B7%20CV%20%2F%20Edge%20AI%20%2F%20Embedded-22C55E?style=flat-square" alt="Open to Summer 2027 internships" />
+  <img src="assets/badges/open-to.svg" alt="Open to Summer 2027 internships" />
 </p>
 
 ---
@@ -45,14 +45,12 @@ class Cnfzon:
 
 ### Contributions to other projects
 
-<!-- The status badges read the live PR state from GitHub, so they update on their own. -->
-
 | Project | What I changed | Status |
 |---|---|---|
-| [**Tera Term**](https://github.com/TeraTermProject/teraterm)<br>Windows terminal, C | Fixed two mismatched keys in the Japanese and Italian language files, so the existing translations are actually shown ([#1723](https://github.com/TeraTermProject/teraterm/pull/1723)) | [![PR 1723](https://img.shields.io/github/pulls/detail/state/TeraTermProject/teraterm/1723?style=flat-square&label=PR%20%231723)](https://github.com/TeraTermProject/teraterm/pull/1723) |
-| **Tera Term** | SSH key generator: users can now answer *No* when asked to confirm an empty passphrase ([#1724](https://github.com/TeraTermProject/teraterm/pull/1724)) | [![PR 1724](https://img.shields.io/github/pulls/detail/state/TeraTermProject/teraterm/1724?style=flat-square&label=PR%20%231724)](https://github.com/TeraTermProject/teraterm/pull/1724) |
-| **Tera Term** | Corrected the row reported by UTF-8 mouse tracking (mode 1005) on tall windows ([#1725](https://github.com/TeraTermProject/teraterm/pull/1725)) | [![PR 1725](https://img.shields.io/github/pulls/detail/state/TeraTermProject/teraterm/1725?style=flat-square&label=PR%20%231725)](https://github.com/TeraTermProject/teraterm/pull/1725) |
-| [**FPGATwin**](https://github.com/min4604/FPGATwin)<br>Virtual FPGA board, Python | Picks the top module by matching ports against the pin constraints, so a testbench in the same folder is no longer built as the design; with regression tests ([#7](https://github.com/min4604/FPGATwin/pull/7)) | [![PR 7](https://img.shields.io/github/pulls/detail/state/min4604/FPGATwin/7?style=flat-square&label=PR%20%237)](https://github.com/min4604/FPGATwin/pull/7) |
+| [**Tera Term**](https://github.com/TeraTermProject/teraterm)<br>Windows terminal, C | Fixed two mismatched keys in the Japanese and Italian language files, so the existing translations are actually shown ([#1723](https://github.com/TeraTermProject/teraterm/pull/1723)) | ✅&nbsp;Merged |
+| **Tera Term** | SSH key generator: users can now answer *No* when asked to confirm an empty passphrase ([#1724](https://github.com/TeraTermProject/teraterm/pull/1724)) | ✅&nbsp;Merged |
+| **Tera Term** | Corrected the row reported by UTF-8 mouse tracking (mode 1005) on tall windows ([#1725](https://github.com/TeraTermProject/teraterm/pull/1725)) | ✅&nbsp;Merged |
+| [**FPGATwin**](https://github.com/min4604/FPGATwin)<br>Virtual FPGA board, Python | Picks the top module by matching ports against the pin constraints, so a testbench in the same folder is no longer built as the design; with regression tests ([#7](https://github.com/min4604/FPGATwin/pull/7)) | ✅&nbsp;Merged |
 
 ### Projects I maintain
 
@@ -61,7 +59,7 @@ class Cnfzon:
 <td width="50%" valign="top">
 
 ### 🧩 [FSM Block Editor](https://github.com/cnfzon/fsm_editor)
-[![License](https://img.shields.io/github/license/cnfzon/fsm_editor?style=flat-square)](https://github.com/cnfzon/fsm_editor/blob/main/LICENSE) [![Version](https://img.shields.io/github/v/tag/cnfzon/fsm_editor?style=flat-square&label=version)](https://github.com/cnfzon/fsm_editor/tags) [![Try it online](https://img.shields.io/badge/try%20it-online-22C55E?style=flat-square)](https://cnfzon.github.io/fsm_editor/)
+[![License](assets/badges/license-mit.svg)](https://github.com/cnfzon/fsm_editor/blob/main/LICENSE) [![Try it online](assets/badges/try-online.svg)](https://cnfzon.github.io/fsm_editor/)
 
 <a href="https://cnfzon.github.io/fsm_editor/"><img src="https://raw.githubusercontent.com/cnfzon/fsm_editor/main/docs/images/simulator.png" alt="FSM Block Editor simulating a code lock: state diagram, waveforms and a virtual board" width="100%" /></a>
 
@@ -73,7 +71,7 @@ Draw a state diagram in the browser and get synthesizable Verilog for the Xilinx
 <td width="50%" valign="top">
 
 ### 🕹️ [nes-netplay](https://github.com/cnfzon/nes_emulato)
-[![License](https://img.shields.io/github/license/cnfzon/nes_emulato?style=flat-square)](https://github.com/cnfzon/nes_emulato/blob/main/LICENSE) [![CI](https://img.shields.io/github/actions/workflow/status/cnfzon/nes_emulato/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/cnfzon/nes_emulato/actions/workflows/ci.yml) ![Rust](https://img.shields.io/badge/Rust-2024%20edition-B7410E?style=flat-square&logo=rust&logoColor=white)
+[![License](assets/badges/license-mit.svg)](https://github.com/cnfzon/nes_emulato/blob/main/LICENSE) [![CI](https://github.com/cnfzon/nes_emulato/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/cnfzon/nes_emulato/actions/workflows/ci.yml) ![Rust](assets/badges/rust.svg)
 
 A NES emulator I wrote on my own in Rust: CPU, PPU and five-channel APU with a deterministic core, replay recording, and two-player UDP netplay in lockstep or rollback mode.
 
@@ -89,7 +87,7 @@ CI runs formatting, Clippy and tests on Linux and Windows.
 <td colspan="2" valign="top">
 
 ### 📱 [MirrorBridge](https://github.com/cnfzon/mirrorbridge)
-[![License](https://img.shields.io/github/license/cnfzon/mirrorbridge?style=flat-square)](https://github.com/cnfzon/mirrorbridge/blob/main/LICENSE) [![CI](https://img.shields.io/github/actions/workflow/status/cnfzon/mirrorbridge/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/cnfzon/mirrorbridge/actions/workflows/ci.yml) ![Status](https://img.shields.io/badge/status-early%20stage-F59E0B?style=flat-square)
+[![License](assets/badges/license-mit.svg)](https://github.com/cnfzon/mirrorbridge/blob/main/LICENSE) [![CI](https://github.com/cnfzon/mirrorbridge/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/cnfzon/mirrorbridge/actions/workflows/ci.yml) ![Status](assets/badges/early-stage.svg)
 
 Wireless iPhone mirroring and control for Windows, designed as pluggable streaming and input backends.
 
@@ -308,20 +306,20 @@ STM32 racing-wheel controller with a custom UART protocol, a pygame dashboard an
 ## 🧰 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,ts,js,rust&perline=6" alt="Python, C, C++, TypeScript, JavaScript, Rust" /><br><br>
-  <img src="https://skillicons.dev/icons?i=pytorch,opencv,matlab,arduino,raspberrypi,linux&perline=6" alt="PyTorch, OpenCV, MATLAB, Arduino, Raspberry Pi, Linux" /><br><br>
-  <img src="https://skillicons.dev/icons?i=nodejs,nextjs,threejs,firebase,mongodb,tailwind&perline=6" alt="Node.js, Next.js, Three.js, Firebase, MongoDB, Tailwind CSS" /><br><br>
-  <img src="https://skillicons.dev/icons?i=docker,cloudflare,vercel,git,githubactions,bash&perline=6" alt="Docker, Cloudflare, Vercel, Git, GitHub Actions, Bash" />
+  <img src="assets/skills-languages.svg" alt="Python, C, C++, TypeScript, JavaScript, Rust" /><br><br>
+  <img src="assets/skills-ai-embedded.svg" alt="PyTorch, OpenCV, MATLAB, Arduino, Raspberry Pi, Linux" /><br><br>
+  <img src="assets/skills-web.svg" alt="Node.js, Next.js, Three.js, Firebase, MongoDB, Tailwind CSS" /><br><br>
+  <img src="assets/skills-devops.svg" alt="Docker, Cloudflare, Vercel, Git, GitHub Actions, Bash" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/STM32-CubeIDE-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white" alt="STM32" />
-  <img src="https://img.shields.io/badge/NVIDIA-Jetson-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="Jetson" />
-  <img src="https://img.shields.io/badge/Verilog-Xilinx%20SP601-E01F27?style=flat-square" alt="Verilog on Xilinx SP601" />
-  <img src="https://img.shields.io/badge/KiCad-PCB-314CB0?style=flat-square&logo=kicad&logoColor=white" alt="KiCad" />
-  <img src="https://img.shields.io/badge/Cadence-Virtuoso-A61E22?style=flat-square" alt="Cadence Virtuoso" />
-  <img src="https://img.shields.io/badge/Synopsys-DFT%20%2F%20TetraMAX-5A2D82?style=flat-square" alt="Synopsys DFT" />
-  <img src="https://img.shields.io/badge/I2C%20%C2%B7%20UART-sensors-64748B?style=flat-square" alt="I2C UART" />
+  <img src="assets/badges/stm32.svg" alt="STM32" />
+  <img src="assets/badges/jetson.svg" alt="Jetson" />
+  <img src="assets/badges/verilog.svg" alt="Verilog on Xilinx SP601" />
+  <img src="assets/badges/kicad.svg" alt="KiCad" />
+  <img src="assets/badges/cadence.svg" alt="Cadence Virtuoso" />
+  <img src="assets/badges/synopsys.svg" alt="Synopsys DFT" />
+  <img src="assets/badges/sensors.svg" alt="I2C UART" />
 </p>
 
 ---
@@ -343,5 +341,5 @@ STM32 racing-wheel controller with a custom UART protocol, a pygame dashboard an
 
 <!-- ============================== FOOTER ============================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,45:0EA5E9,100:0F172A&height=110&section=footer" alt="" width="100%" />
+  <img src="assets/footer.svg" alt="" width="100%" />
 </p>
